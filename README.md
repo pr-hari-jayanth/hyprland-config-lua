@@ -18,6 +18,7 @@ A minimal Hyprland rice with Nord, Catppuccin Mocha, Gruvbox Dark & Monochrome t
 - **Dunst** — notification daemon
 - **mpd + rmpc** — music player with album art notifications
 - **swaybg** — wallpaper (switches with theme)
+- **SDDM** — SilentSDDM Catppuccin Mocha greeter with laptop-friendly HiDPI scaling
 - **Flameshot** — `Super+Shift+S` region screenshot → clipboard
 - **Night light** — `Super+N` toggles hyprsunset (4500K)
 - **Theme switcher** — `Super+Shift+T` cycles Nord ↔ Catppuccin Mocha ↔ Gruvbox Dark ↔ Monochrome (colors, wallpapers, GTK theme, Brave theme, Waybar style)
@@ -63,6 +64,11 @@ The script will:
 6. Enable services (bluetooth, mpd)
 
 Reboot or restart Hyprland after install.
+
+## SDDM greeter
+
+See [sddm/README.md](sddm/README.md) for the SilentSDDM Catppuccin Mocha
+setup, preview, and install steps.
 
 ## Cursor
 
